@@ -1,0 +1,16 @@
+{
+  "name": "chi-bepazam",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node script/build.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.468.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
